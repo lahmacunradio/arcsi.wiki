@@ -1,0 +1,2 @@
+* **If you cannot install a plugin (an FTP login etc. window pops up instead of installing)**
+   * Log in to the wordpress container and make sure that the `wp-content` folder has `www-data:www-data` ownership (instead of `root:root`)
